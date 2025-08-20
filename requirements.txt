@@ -1,0 +1,8 @@
+opencv-python
+numpy
+pyaudio
+librosa
+tensorflow
+keras
+scikit-learn
+deepface

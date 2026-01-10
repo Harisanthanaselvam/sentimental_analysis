@@ -29,7 +29,7 @@ This project is a **real-time emotion recognition system** that combines **facia
 
 1. **Clone the repository**  
 ```bash
-git clone https://github.com/BlessonJoel04/Realtime-Emotion-Recognition.git
+git clone https://github.com/Realtime-Emotion-Recognition.git
 cd Realtime-Emotion-Recognition
 ```
 
